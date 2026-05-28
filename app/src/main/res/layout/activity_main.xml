@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2E3440">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="8-BIT ARCADE"
+        android:textColor="#EBCB8B"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:typeface="monospace"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnPrev"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:text="&lt;"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:typeface="monospace"
+        android:background="@drawable/rounded_button"
+        android:textColor="#ECEFF4"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/viewFlipper"
+        app:layout_constraintBottom_toBottomOf="@+id/viewFlipper"
+        android:layout_marginStart="16dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnNext"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:text="&gt;"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:typeface="monospace"
+        android:background="@drawable/rounded_button"
+        android:textColor="#ECEFF4"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/viewFlipper"
+        app:layout_constraintBottom_toBottomOf="@+id/viewFlipper"
+        android:layout_marginEnd="16dp"/>
+
+    <ViewFlipper
+        android:id="@+id/viewFlipper"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="1:1"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintBottom_toTopOf="@id/btnPlay"
+        app:layout_constraintStart_toEndOf="@id/btnPrev"
+        app:layout_constraintEnd_toStartOf="@id/btnNext">
+        
+        <!-- Game 1: Retro Racing -->
+        <LinearLayout 
+            android:layout_width="match_parent" 
+            android:layout_height="match_parent" 
+            android:orientation="vertical"
+            android:background="@drawable/card_border"
+            android:padding="16dp">
+            
+            <TextView 
+                android:layout_width="match_parent" 
+                android:layout_height="wrap_content" 
+                android:text="Retro Racing" 
+                android:textSize="26sp" 
+                android:textStyle="bold" 
+                android:typeface="monospace" 
+                android:textColor="#A3BE8C" 
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+                
+            <!-- Место для скриншота игры -->
+            <ImageView
+                android:id="@+id/imgRacing"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#2E3440"
+                android:src="@drawable/cover_racing"
+                android:scaleType="fitCenter" />
+        </LinearLayout>
+
+        <!-- Game 2: Space Shooter -->
+        <LinearLayout 
+            android:layout_width="match_parent" 
+            android:layout_height="match_parent" 
+            android:orientation="vertical"
+            android:background="@drawable/card_border"
+            android:padding="16dp">
+            
+            <TextView 
+                android:layout_width="match_parent" 
+                android:layout_height="wrap_content" 
+                android:text="Space Shooter" 
+                android:textSize="26sp" 
+                android:textStyle="bold" 
+                android:typeface="monospace" 
+                android:textColor="#88C0D0" 
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+                
+            <!-- Место для скриншота игры -->
+            <ImageView
+                android:id="@+id/imgShooter"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#2E3440"
+                android:src="@drawable/cover_shooter"
+                android:scaleType="fitCenter" />
+        </LinearLayout>
+
+        <!-- Game 3: Snake -->
+        <LinearLayout 
+            android:layout_width="match_parent" 
+            android:layout_height="match_parent" 
+            android:orientation="vertical"
+            android:background="@drawable/card_border"
+            android:padding="16dp">
+            
+            <TextView 
+                android:layout_width="match_parent" 
+                android:layout_height="wrap_content" 
+                android:text="Snake" 
+                android:textSize="26sp" 
+                android:textStyle="bold" 
+                android:typeface="monospace" 
+                android:textColor="#A3BE8C" 
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+                
+            <!-- Место для скриншота игры -->
+            <ImageView
+                android:id="@+id/imgSnake"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#2E3440"
+                android:src="@drawable/cover_snake"
+                android:scaleType="fitCenter" />
+        </LinearLayout>
+
+        <!-- Game 4: Tic Tac Toe -->
+        <LinearLayout 
+            android:layout_width="match_parent" 
+            android:layout_height="match_parent" 
+            android:orientation="vertical"
+            android:background="@drawable/card_border"
+            android:padding="16dp">
+            
+            <TextView 
+                android:layout_width="match_parent" 
+                android:layout_height="wrap_content" 
+                android:text="Tic Tac Toe" 
+                android:textSize="26sp" 
+                android:textStyle="bold" 
+                android:typeface="monospace" 
+                android:textColor="#BF616A" 
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+                
+            <!-- Место для скриншота игры -->
+            <ImageView
+                android:id="@+id/imgTicTacToe"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#2E3440"
+                android:src="@drawable/cover_tictactoe"
+                android:scaleType="fitCenter" />
+        </LinearLayout>
+
+    </ViewFlipper>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnPlay"
+        android:layout_width="200dp"
+        android:layout_height="72dp"
+        android:text="PLAY"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:typeface="monospace"
+        android:background="@drawable/rounded_button_play"
+        android:textColor="#2E3440"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="48dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
